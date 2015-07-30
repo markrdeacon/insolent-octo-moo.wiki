@@ -1,7 +1,7 @@
 Welcome to the insolent-octo-moo wiki!  
 ***
 
-This is going to be the most awesome project since Windows Vista.
+This is going to be the most awesome project since ducking-octo-meme.
 
 	public void Print(string msg)
 	{
